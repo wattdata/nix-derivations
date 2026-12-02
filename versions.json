@@ -30,13 +30,13 @@
     }
   },
   "roborev": {
-    "version": "0.76.0",
+    "version": "0.77.0",
     "repo": "kenn-io/roborev",
     "hashes": {
-      "x86_64-linux": "sha256-Vywd+2+0pECWDSH0yWhjWklbDmUcAEbumZB0GVc31LY=",
-      "aarch64-linux": "sha256-W/L8VfpBUP0mkNuflWiLwTdk9Ttem0ThqZh64hs5uyM=",
-      "x86_64-darwin": "sha256-LdrdC0RvhL9YRMFwiNe9gQjGiIXUjdAfZB5/Yh6mh08=",
-      "aarch64-darwin": "sha256-9AIajoMw+mvbWWM8MiWBNeBFUfI20J/9twRNAPJUL7U="
+      "x86_64-linux": "sha256-CRmIA0GLS8PuD4rYdYIZbjhYXNRfg25RezIvm23RHD8=",
+      "aarch64-linux": "sha256-nKr9orH3Niky7o4ieBX2mk+kSEiVEQ4JoSfLN9qZP5s=",
+      "x86_64-darwin": "sha256-vD7Pw7j7PCoxSAXCy0F576RtEajPSAUtaAN1rzr9Zw0=",
+      "aarch64-darwin": "sha256-DSoFevL0BiBATEQJEVamSdE3S4x5ZlCwHa1NHyPDskE="
     }
   },
   "gh-dash": {
@@ -70,22 +70,22 @@
     }
   },
   "codex": {
-    "version": "0.172.0",
+    "version": "0.173.0",
     "repo": "openai/codex",
     "hashes": {
-      "x86_64-linux": "sha256-Y+OwAGXtf2IWbQUi4X9mPLhmox2A0D5jNlSC7TSh2ZE=",
-      "aarch64-linux": "sha256-+vF7gHGSfzM0aoBdyMtF3k4IwNdc8OXmjOzdyii4hh4=",
-      "x86_64-darwin": "sha256-telIKPRRcfE9gd4rlsrgXAt+an8vfTydTnSL49OQbAI=",
-      "aarch64-darwin": "sha256-CXABbUggmgnEA5E5Yp7Xm0oxxePYZOeSwENBnZj6ZGY="
+      "x86_64-linux": "sha256-nqNmnIh43mV42K2GZTNi2fBrK8KFJHoVhXp/hFzhPew=",
+      "aarch64-linux": "sha256-YH2u05GUpXoM5Ifo3SAQBMdkjioH572n0DonXwPhokw=",
+      "x86_64-darwin": "sha256-noU40QEmjVA+Nlm+s4/8d9B8rlg+Rs/dp9iXyiHXgMY=",
+      "aarch64-darwin": "sha256-EoqsO8ED7JvOuYJFszVNP+sGQpHYDuSJV1O5F0724Tw="
     }
   },
   "claude-code": {
-    "version": "2.1.333",
+    "version": "2.1.334",
     "hashes": {
-      "x86_64-linux": "sha256-2LTrhbffVEpy1pB3kEjsXv9gwUdfAM3U9z0MRzY0lns=",
-      "aarch64-linux": "sha256-mPu2ZFcSEHaGz/xYE7HPkEhhHr9bfcwv6EPOv5X/dbI=",
-      "x86_64-darwin": "sha256-rynqQ5bQGhScasMDU/eSGmdoYVyRk/Ds6Jz0MjgzTQs=",
-      "aarch64-darwin": "sha256-9uboNxTLfXPGXiI14d9qAI9E5GaLPP7MHeqWMcgVnRI="
+      "x86_64-linux": "sha256-OPibWszgxljNAUWttTsnvNJvoEbwaNhY8t+YyfBGewU=",
+      "aarch64-linux": "sha256-oVwArkP2FSXZggujt8cjCTIo3LXtJsEoXKl2D3yVrfk=",
+      "x86_64-darwin": "sha256-Q1VtZ9Z1WiIhkZVOpPdsgFmg85sYtiuA9VbaRpxICaE=",
+      "aarch64-darwin": "sha256-mUAPUQaS5v984aW4FsLoitWsj2fkqsbfylfTrG9qEn0="
     }
   }
 }
