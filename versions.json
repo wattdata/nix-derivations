@@ -70,22 +70,22 @@
     }
   },
   "codex": {
-    "version": "0.173.0",
+    "version": "0.174.0",
     "repo": "openai/codex",
     "hashes": {
-      "x86_64-linux": "sha256-nqNmnIh43mV42K2GZTNi2fBrK8KFJHoVhXp/hFzhPew=",
-      "aarch64-linux": "sha256-YH2u05GUpXoM5Ifo3SAQBMdkjioH572n0DonXwPhokw=",
-      "x86_64-darwin": "sha256-noU40QEmjVA+Nlm+s4/8d9B8rlg+Rs/dp9iXyiHXgMY=",
-      "aarch64-darwin": "sha256-EoqsO8ED7JvOuYJFszVNP+sGQpHYDuSJV1O5F0724Tw="
+      "x86_64-linux": "sha256-w1TQhxRSFUnxt/aN4AwezqsWcu9iH0IegDugVqelEBM=",
+      "aarch64-linux": "sha256-nxuzEqlYF4rD4IocrbOanxp+qo20neaRCOU8RQCl6Qo=",
+      "x86_64-darwin": "sha256-5C1Q8pvcUE6piBPzBXoDpWuAaxrZcqOJsnvYalKL+is=",
+      "aarch64-darwin": "sha256-YGE/T5LTGf/DBluMB7sTOQaerse44pBQxprtH1kiTvU="
     }
   },
   "claude-code": {
-    "version": "2.1.335",
+    "version": "2.1.336",
     "hashes": {
-      "x86_64-linux": "sha256-vd/YVCQiuf+ibZ0h5crUOfqCWiEexHHL42t5ulH72Eg=",
-      "aarch64-linux": "sha256-EY/XYMnXgqUGghbyj7XG9Hzf4UzsYpySNmhalmcNxsg=",
-      "x86_64-darwin": "sha256-e9sQJv+blqDZGXOlqwfIZ5sFaMGkx9JqwZ+A5HUTXhA=",
-      "aarch64-darwin": "sha256-t2+rBDjH7sr7VGHRG+wfoDgmjzk3lb7ZMvOxJLsS0nw="
+      "x86_64-linux": "sha256-XTQEFl284nmeUjdTYaNwQVHJJ82xx9K0LseEeqIfJto=",
+      "aarch64-linux": "sha256-WyB6DEeZ+LyWjkMBXqeDRJ32RnvVtORLVl0ZmvqtEmc=",
+      "x86_64-darwin": "sha256-cPsvqydD9qM/PcKocWHK+H1DiKgLWmLcuzFiOqaNmh8=",
+      "aarch64-darwin": "sha256-X/fRMuprTHvteebVHWF1hafj3SS2m+xVkE++1oXkd3I="
     }
   }
 }
