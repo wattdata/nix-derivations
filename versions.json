@@ -1,12 +1,12 @@
 {
   "nsc": {
-    "version": "0.0.602",
+    "version": "0.0.604",
     "repo": "namespacelabs/foundation",
     "hashes": {
-      "x86_64-linux": "sha256-b6Em3jR0f+lMWnNTiSqpnl6G9oxrbCFSOFuIJCE+Ycw=",
-      "aarch64-linux": "sha256-CztzPWCeMyre8CJcW8p4q/tr64RrF+XM0sZUxlTxANU=",
-      "x86_64-darwin": "sha256-XaCxsxjrWNCYtqiWByYNacvAGts+P2MOLYeXnw455qI=",
-      "aarch64-darwin": "sha256-TsYfIBtbZuLxtoavJq0NP68HjDCG8rOnQn2qODtU6Nc="
+      "x86_64-linux": "sha256-h9L3GRFbGBNt+fBL4wRGpZu6k5/cwZJXCliOX52KkvQ=",
+      "aarch64-linux": "sha256-jeiOosDlPm0p7voQbBSb7BUeXLL9UCtDX9s/vapV4qI=",
+      "x86_64-darwin": "sha256-knlCurhwHHq2eHKZk2WlYEMXxazDXLkH93SoL5oMBPM=",
+      "aarch64-darwin": "sha256-OvsY9U+fMrXns6eTYkJXogRGANv6NtCGHYJXxmGg838="
     }
   },
   "devbox": {
@@ -80,12 +80,12 @@
     }
   },
   "claude-code": {
-    "version": "2.1.336",
+    "version": "2.1.337",
     "hashes": {
-      "x86_64-linux": "sha256-XTQEFl284nmeUjdTYaNwQVHJJ82xx9K0LseEeqIfJto=",
-      "aarch64-linux": "sha256-WyB6DEeZ+LyWjkMBXqeDRJ32RnvVtORLVl0ZmvqtEmc=",
-      "x86_64-darwin": "sha256-cPsvqydD9qM/PcKocWHK+H1DiKgLWmLcuzFiOqaNmh8=",
-      "aarch64-darwin": "sha256-X/fRMuprTHvteebVHWF1hafj3SS2m+xVkE++1oXkd3I="
+      "x86_64-linux": "sha256-4QL1dSAZZXR3oPOfnI7tK6t7+Z5q275L4Q+TmomQ4oI=",
+      "aarch64-linux": "sha256-EVnYxZgRY8PJiPj1Q/AxSuLezuGdnJeSa60gPOk/tco=",
+      "x86_64-darwin": "sha256-xC+69RviVjuYPMfseSZoj6HcmUhXwcVQIgsAmfzfTY8=",
+      "aarch64-darwin": "sha256-dbUan27DQYZZVEeajqIJbkgxIigWcStRuzKs4e5FZX8="
     }
   }
 }
