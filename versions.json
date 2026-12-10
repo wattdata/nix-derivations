@@ -50,13 +50,13 @@
     }
   },
   "signoz-mcp-server": {
-    "version": "1.0.1",
+    "version": "1.1.1",
     "repo": "SigNoz/signoz-mcp-server",
     "hashes": {
-      "x86_64-linux": "sha256-IdhEeDG2gkkt0PBSRuRpFhPTSK6YDkaWvotZx5bTWw4=",
-      "aarch64-linux": "sha256-j+fFj9FR7BMtdkuuHsVwYrxusqgYK5TQRUeVY6QW6Uo=",
-      "x86_64-darwin": "sha256-mxkokGQrj1IaxKGwc/VTQabfbsQWWP/wnGo9KGjETDo=",
-      "aarch64-darwin": "sha256-Wn2+4EPDBL97lVDS/jh/F12lgn3uXvFmcxAZOOhLp7A="
+      "x86_64-linux": "sha256-O+VWPV2+kR2Z6CINi4TS/qik0ReQGLkkJtNcaNGgRjE=",
+      "aarch64-linux": "sha256-PMWFOaKjD8tvm4/OeMmB9ZQfOJk+R0PAday9GuLYOVQ=",
+      "x86_64-darwin": "sha256-Zxi2j0BDVc6VC2fxV19zEL5OuvzQ/QpaoTGmSLY1/QQ=",
+      "aarch64-darwin": "sha256-M0qZK3UvZ5uCLomqLMWm9iZHv1GJ9yWu/sCCQ1/fpRg="
     }
   },
   "seaweedfs": {
@@ -80,12 +80,12 @@
     }
   },
   "claude-code": {
-    "version": "2.1.340",
+    "version": "2.1.341",
     "hashes": {
-      "x86_64-linux": "sha256-y7VGbFgPDQ2/9nFXHrohWGdzbUOvjnuJREb9Q5OqxbQ=",
-      "aarch64-linux": "sha256-G01Ylm6XXRGtLH2T/5u1NNgn6+bqDhRWcInkWASo+yo=",
-      "x86_64-darwin": "sha256-H4BZcnvOWGP6HXEZCByyE4nPRokK+7IrMwgKl5JsA84=",
-      "aarch64-darwin": "sha256-IKzDVR4y7+usoKO6upkCoyFVRf4LUPppLeWTs/sxuR8="
+      "x86_64-linux": "sha256-ftV1k3QkdE4kTxZWDXFDjB9Od/PRSHsk0VPSdQ60uqo=",
+      "aarch64-linux": "sha256-tAb7gQ3xBkNBa2aZvKsMZKS7bHp2a1wJpZGuD30/a5E=",
+      "x86_64-darwin": "sha256-0pd0hvgvxq6SdnoIWBlejKxito8h2Dgk957eGVzSLzM=",
+      "aarch64-darwin": "sha256-2HZKpxTvZKWxHfxWAVWGock/nQE0RMchqG2byLH7680="
     }
   }
 }
