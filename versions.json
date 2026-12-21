@@ -20,13 +20,13 @@
     }
   },
   "beads": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "repo": "gastownhall/beads",
     "hashes": {
-      "x86_64-linux": "sha256-qhXtBkWtVszM+xUtY2yIh3o7hxXFwMSlF9py2rC4HF0=",
-      "aarch64-linux": "sha256-rus63zvsXW2FpoLW5F20L2dND4dOTdF7jMdQR90jOtA=",
-      "x86_64-darwin": "sha256-u/c8wTycQKtaKYxHrWEWbjaFWzMWiQIf8loQ1LIpRNU=",
-      "aarch64-darwin": "sha256-K7aMZbpEdnySyJWK11+qs2sFhtoAglQwx/sK8lJyADk="
+      "x86_64-linux": "sha256-UhmL5mhYhvMKDwXSiI8cVzHFAK4/tI8zD1PduYqXkWA=",
+      "aarch64-linux": "sha256-M7BADYq57F7GMdMNSVDspBaTSp6aN+d4wuKz83fLbtE=",
+      "x86_64-darwin": "sha256-HDzoHx9D579HpZqhwZgqKwkKpDAzQX+iS79qlPmKQa8=",
+      "aarch64-darwin": "sha256-tCQYT9LOWAtt4Lxzu9nG4n40pPUtlmE1QuJ2jbrnmX4="
     }
   },
   "roborev": {
