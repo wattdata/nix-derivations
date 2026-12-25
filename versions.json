@@ -1,12 +1,12 @@
 {
   "nsc": {
-    "version": "0.0.612",
+    "version": "0.0.614",
     "repo": "namespacelabs/foundation",
     "hashes": {
-      "x86_64-linux": "sha256-DSYWfPTmW7w1/bnchdAEIyRPZ8jUR467UclVV3GR4Kg=",
-      "aarch64-linux": "sha256-Y3OC2xfN1zbQ2gpoUcHCbEyVuPTiXmIjdTDeXW0gQ6g=",
-      "x86_64-darwin": "sha256-Y28nDGi/NW5EzY97wkF+u/cjgFgjFFkbk1NoD3jlWLQ=",
-      "aarch64-darwin": "sha256-qOzNdgY5BsP7QhAQCKqHuM+YgD2i2fqRQWz59X+Eoac="
+      "x86_64-linux": "sha256-f9rcCL8VO9hSjpjZxuqEnZ/mZcnAq0uo1mzFL68PumI=",
+      "aarch64-linux": "sha256-F9agbF/gttt67XFEnEQ3/1xSmfX1+E6eH3q+9rqOQjA=",
+      "x86_64-darwin": "sha256-ChQ+h77PBLO6SY8ZVzQ1KI27ICLRTZRmNIldU9cUsNs=",
+      "aarch64-darwin": "sha256-WQOu9TBkf62okGiEdEeP9DxmeQxPg+5z2JTj/u7wilA="
     }
   },
   "devbox": {
@@ -30,33 +30,33 @@
     }
   },
   "roborev": {
-    "version": "0.79.0",
+    "version": "0.80.0",
     "repo": "kenn-io/roborev",
     "hashes": {
-      "x86_64-linux": "sha256-mfsLW/hsxREVxpkSw1/80M6gtgJChkAjKnkS8mb/Pk8=",
-      "aarch64-linux": "sha256-7Fk9xmf+uIVe3dZAQ7rBml0/BkBRHmq5/9BGVZS6ehs=",
-      "x86_64-darwin": "sha256-XUZuag83r93qydQsOxA5buhuOV0ZUEM6kTghx3e6pjY=",
-      "aarch64-darwin": "sha256-aWEhkLFzjvCl/zexnOyWU1l9eOi/2zq8FsYIPln7O3g="
+      "x86_64-linux": "sha256-1YCKrWrHiXsWAGK6CJHnKooRtoxfuuzvmrRrph4PgTo=",
+      "aarch64-linux": "sha256-aNO7ZJuEChjq8Thn1jpV7+MhuhWtui3ZGJyxi5VnEJA=",
+      "x86_64-darwin": "sha256-GrtywsM45UUzG8mYQdmrs4QM47S9lAMJ8MVYy1pZiz4=",
+      "aarch64-darwin": "sha256-h6zEJctotHut4RAxpr1VMMgt86Qj3lDe/3xtIgY0dmc="
     }
   },
   "gh-dash": {
-    "version": "4.28.0",
+    "version": "4.28.1",
     "repo": "dlvhdr/gh-dash",
     "hashes": {
-      "x86_64-linux": "sha256-8ZEOwH7IGtd4xc5+px2ipEUyINfP6iU9GDguFuz0AZw=",
-      "aarch64-linux": "sha256-QLkv0/hrG57YjKd/MuLg5wb/KBp1aSald3xBg9icBAk=",
-      "x86_64-darwin": "sha256-HE8j39qwEyOhso3W2ImzkKGzA/mnt8nf+o0rqf5Mhoc=",
-      "aarch64-darwin": "sha256-Qi+EimxlfX0AnWLfukFTDI20QSM4Ata6DeUTchEEOwo="
+      "x86_64-linux": "sha256-1Q5eULGvBzLIlYdg+rXH1hz8I8Zc9+9NWA9xnGpH1DI=",
+      "aarch64-linux": "sha256-vj67jnb3rGtQkePT6Mgsi/ocYuJAtytLlDOMDORvuek=",
+      "x86_64-darwin": "sha256-bJidHmpNJT89AsLi502CMqKsMC9KKI4iLa4sMq2Ambg=",
+      "aarch64-darwin": "sha256-4LgyV9RFpYfR3u/gFecrMOha/bK1Kd99PpQdv0S1H54="
     }
   },
   "signoz-mcp-server": {
-    "version": "1.2.0",
+    "version": "1.3.0",
     "repo": "SigNoz/signoz-mcp-server",
     "hashes": {
-      "x86_64-linux": "sha256-dsBaDK2qQvB3VVLhx1Ci2LMSbznaLkDJTCXWSBVvR6E=",
-      "aarch64-linux": "sha256-1Lx742GmVv+vfddoQ23DwYe9unY+FZOUM2Pq6KdTNak=",
-      "x86_64-darwin": "sha256-DxNbRb6E1iNvg4KFshTspUUcxfUTdyShTK8gOCyvvmQ=",
-      "aarch64-darwin": "sha256-3wo393jAl8dV14+JmMRxnBDIVXL7T7Ma1FdzPH3awZc="
+      "x86_64-linux": "sha256-h2rA6kSW7PEyVBS0BzgSPdfDkGMIZn7765+YpC41z2g=",
+      "aarch64-linux": "sha256-7UAjtSPHKyMzpI7g5SuIqAW5dnz+qz4pMSgSrBtWhy8=",
+      "x86_64-darwin": "sha256-9znQF+6YnU+cWH17PorcjFdmmFXcQffZ4oU347OHuCo=",
+      "aarch64-darwin": "sha256-tEK2wvtglaS9KnkT7ya7mur8+WOvFCUYnvCSM8iFD94="
     }
   },
   "seaweedfs": {
@@ -80,12 +80,12 @@
     }
   },
   "claude-code": {
-    "version": "2.1.357",
+    "version": "2.1.358",
     "hashes": {
-      "x86_64-linux": "sha256-E6CnOx/6xd0CfWrpFxX+LSP1xk1qSN33C3AS+ezl3GI=",
-      "aarch64-linux": "sha256-JMZnOnFpQBF0pXvaiI447Sf6DYgjtiFNuckNkHsoV1Q=",
-      "x86_64-darwin": "sha256-45HbVia0DlQjvl2/QqtF7csTsjVXCYKGqCJnaBEZF6k=",
-      "aarch64-darwin": "sha256-xI9nvOelbz7hOSLLA8wOXq9c7WC9I7SzZ9nHfm3J0JE="
+      "x86_64-linux": "sha256-tIZ0Brv0BT5ifUZqRt3gi1CZYuTwzSQN7vwI7UQGF9U=",
+      "aarch64-linux": "sha256-jigpjmifhLj75m8J7PmsreYBpQODor9GMbsz3RwhxAE=",
+      "x86_64-darwin": "sha256-7syGrVNy6UIDEVl5i9ajfSZSpX/HUPq96VRp7nIxCHA=",
+      "aarch64-darwin": "sha256-gsCUfiWPKMyFMdbTf7Nn8G8nMcm8BjaKVAOCUMNLjYk="
     }
   }
 }
