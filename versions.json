@@ -50,13 +50,13 @@
     }
   },
   "signoz-mcp-server": {
-    "version": "1.3.0",
+    "version": "1.4.0",
     "repo": "SigNoz/signoz-mcp-server",
     "hashes": {
-      "x86_64-linux": "sha256-h2rA6kSW7PEyVBS0BzgSPdfDkGMIZn7765+YpC41z2g=",
-      "aarch64-linux": "sha256-7UAjtSPHKyMzpI7g5SuIqAW5dnz+qz4pMSgSrBtWhy8=",
-      "x86_64-darwin": "sha256-9znQF+6YnU+cWH17PorcjFdmmFXcQffZ4oU347OHuCo=",
-      "aarch64-darwin": "sha256-tEK2wvtglaS9KnkT7ya7mur8+WOvFCUYnvCSM8iFD94="
+      "x86_64-linux": "sha256-huZnPVPQ8FUQtHt6Uzwr5X1UjRoiN53y4H19/o6Feqc=",
+      "aarch64-linux": "sha256-pCtjkEv1lQPF7oBC/eOUB5Lcxc/v/07YYG9LtpI2E/s=",
+      "x86_64-darwin": "sha256-RiGwzOIYYgXBR5ITmMPnwv8fHEMxrp7Nrg7JHFlfJUs=",
+      "aarch64-darwin": "sha256-abD87q8j3FBM0g1fQYY5ZuY35p60t6jNS4S9go641PY="
     }
   },
   "seaweedfs": {
