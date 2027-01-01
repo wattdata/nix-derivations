@@ -1,12 +1,12 @@
 {
   "nsc": {
-    "version": "0.0.614",
+    "version": "0.0.615",
     "repo": "namespacelabs/foundation",
     "hashes": {
-      "x86_64-linux": "sha256-f9rcCL8VO9hSjpjZxuqEnZ/mZcnAq0uo1mzFL68PumI=",
-      "aarch64-linux": "sha256-F9agbF/gttt67XFEnEQ3/1xSmfX1+E6eH3q+9rqOQjA=",
-      "x86_64-darwin": "sha256-ChQ+h77PBLO6SY8ZVzQ1KI27ICLRTZRmNIldU9cUsNs=",
-      "aarch64-darwin": "sha256-WQOu9TBkf62okGiEdEeP9DxmeQxPg+5z2JTj/u7wilA="
+      "x86_64-linux": "sha256-nq+6g62gmzl11QuqEnMvKTBWk9A0RJ0XMdtOOGYgIdw=",
+      "aarch64-linux": "sha256-e24C8vvPnzx8nYP2VkAKd9yulhngbsBCqETZoEIOKFk=",
+      "x86_64-darwin": "sha256-oLBdwlta2scxHnXg6nDCzD2wOF+VeaCUFxgGDgt0xX0=",
+      "aarch64-darwin": "sha256-32KI4qyIbquoq5HaYZg5ElCYhraaYn0OJ54UFbTDMB0="
     }
   },
   "devbox": {
